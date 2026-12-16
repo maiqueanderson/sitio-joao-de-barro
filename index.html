@@ -3,26 +3,88 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/images/bird-dark.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sítio João de Barro — Day Use, Eventos e Hospedagem em Humildes, Feira de Santana</title>
-    <meta name="description" content="Seu refúgio perfeito para relaxar ou celebrar em Humildes, Feira de Santana – BA. Day Use para até 50 pessoas, eventos e hospedagem exclusiva para até 16 pessoas, com piscinas, área gourmet, quadra de areia e muito verde. Reserve pelo WhatsApp." />
-    <meta property="og:title" content="Sítio João de Barro — Day Use, Eventos e Hospedagem" />
-    <meta property="og:description" content="Seu refúgio perfeito para relaxar ou celebrar, em Humildes, Feira de Santana – BA. Um grupo por vez, privacidade total." />
+    <title>Sítio João de Barro | Day Use, Eventos e Hospedagem em Feira de Santana – BA</title>
+    <meta name="description" content="Sítio para alugar em Humildes, Feira de Santana – BA: Day Use para até 50 pessoas, espaço para eventos e hospedagem exclusiva para até 16 pessoas, com piscina com cascata, área gourmet e quadra de areia. Reserve pelo WhatsApp." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="Sítio João de Barro" />
+    <meta name="geo.region" content="BR-BA" />
+    <meta name="geo.placename" content="Humildes, Feira de Santana" />
+    <link rel="canonical" href="https://sitio-joao-de-barro.vercel.app/" />
+    <meta property="og:site_name" content="Sítio João de Barro" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Sítio João de Barro — Day Use, Eventos e Hospedagem em Feira de Santana" />
+    <meta property="og:description" content="Seu refúgio perfeito para relaxar ou celebrar, em Humildes, Feira de Santana – BA. Day Use, eventos e hospedagem exclusiva — um grupo por vez, privacidade total." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/images/hero-wide.svg" />
+    <meta property="og:url" content="https://sitio-joao-de-barro.vercel.app/" />
+    <meta property="og:image" content="https://drive.google.com/thumbnail?id=19VSzUmBeRCaVd4R0jwDlRZn6QJXLwkFG&amp;sz=w1200" />
+    <meta property="og:image:alt" content="Piscina do Sítio João de Barro em Humildes, Feira de Santana – BA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sítio João de Barro — Day Use, Eventos e Hospedagem" />
+    <meta name="twitter:description" content="Sítio para alugar em Humildes, Feira de Santana – BA. Piscina com cascata, área gourmet, quadra de areia e hospedagem exclusiva." />
+    <meta name="twitter:image" content="https://drive.google.com/thumbnail?id=19VSzUmBeRCaVd4R0jwDlRZn6QJXLwkFG&amp;sz=w1200" />
     <meta name="theme-color" content="#2e2e2e" />
+    <link rel="preload" as="image" href="/images/hero-wide.svg" media="(min-width: 761px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/hero.svg" media="(max-width: 760px)" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LodgingBusiness",
-      "name": "Sítio João de Barro",
-      "description": "Day Use, eventos e hospedagem exclusiva em Humildes, Feira de Santana – BA.",
-      "telephone": "+55 75 99165-3901",
-      "address": { "@type": "PostalAddress", "addressLocality": "Feira de Santana", "addressRegion": "BA", "addressCountry": "BR" },
-      "sameAs": ["https://www.instagram.com/sitiojoaodebarrofsa/"]
+      "@graph": [
+        {
+          "@type": ["LodgingBusiness", "EventVenue"],
+          "@id": "https://sitio-joao-de-barro.vercel.app/#sitio",
+          "name": "Sítio João de Barro",
+          "url": "https://sitio-joao-de-barro.vercel.app/",
+          "description": "Sítio para alugar em Humildes, Feira de Santana – BA, com Day Use para até 50 pessoas, espaço para eventos e hospedagem exclusiva para até 16 pessoas. Piscinas com cascata, área gourmet com churrasqueira, quadra de areia, salão de jogos, parque infantil, redário e fogueira. Um grupo por vez, privacidade total.",
+          "telephone": "+55-75-99165-3901",
+          "image": "https://sitio-joao-de-barro.vercel.app/images/hero-wide.svg",
+          "logo": "https://sitio-joao-de-barro.vercel.app/images/logo-dark.svg",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Feira de Santana",
+            "addressRegion": "BA",
+            "addressCountry": "BR"
+          },
+          "areaServed": ["Feira de Santana", "Humildes", "São Gonçalo dos Campos", "Berimbau"],
+          "sameAs": ["https://www.instagram.com/sitiojoaodebarrofsa/"],
+          "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Piscina adulto e infantil com cascata", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Área gourmet com churrasqueira", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Quadra de areia", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Salão de jogos", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Parque infantil", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Redário", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Quartos climatizados", "value": true }
+          ],
+          "makesOffer": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Day Use no Sítio João de Barro", "description": "Dia inteiro de lazer, das 8h às 17h, espaço exclusivo para grupos de até 50 pessoas." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Eventos no Sítio João de Barro", "description": "Aniversários, confraternizações, casamentos no gramado, formaturas e chás, com estrutura completa." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hospedagem exclusiva no Sítio João de Barro", "description": "Casa com 3 quartos climatizados e toda a área de lazer, para até 16 pessoas." } }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sitio-joao-de-barro.vercel.app/#website",
+          "url": "https://sitio-joao-de-barro.vercel.app/",
+          "name": "Sítio João de Barro",
+          "inLanguage": "pt-BR",
+          "publisher": { "@id": "https://sitio-joao-de-barro.vercel.app/#sitio" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "O espaço é exclusivo para o meu grupo?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Um grupo por vez, com privacidade total, seja no Day Use, em eventos ou na hospedagem." } },
+            { "@type": "Question", "name": "Quantas pessoas cabem no Sítio João de Barro?", "acceptedAnswer": { "@type": "Answer", "text": "No Day Use, até 50 pessoas. Na hospedagem, até 16 pessoas, em 3 quartos climatizados." } },
+            { "@type": "Question", "name": "Qual o horário do Day Use?", "acceptedAnswer": { "@type": "Answer", "text": "Das 8h às 17h, um dia inteiro para aproveitar piscinas, área gourmet, quadra de areia, salão de jogos, parque infantil e redário." } },
+            { "@type": "Question", "name": "Onde fica o Sítio João de Barro?", "acceptedAnswer": { "@type": "Answer", "text": "Em Humildes, Feira de Santana – BA, pertinho da festa de São Pedro de Humildes, a cerca de 16 minutos de Berimbau e 22 minutos de São Gonçalo dos Campos." } },
+            { "@type": "Question", "name": "Como faço para reservar e saber os valores?", "acceptedAnswer": { "@type": "Answer", "text": "Preencha o formulário do site ou chame no WhatsApp (75) 99165-3901 com a data, o tipo de reserva e o número de pessoas." } }
+          ]
+        }
+      ]
     }
     </script>
   </head>

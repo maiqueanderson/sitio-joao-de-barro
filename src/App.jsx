@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import {
   ArrowRight, ArrowUpRight, BedDouble, CalendarDays, Check, ChevronLeft, ChevronRight,
-  Clock, Flame, Instagram, MapPin, Menu, MessageCircle, Minus, Plus, Sparkles,
-  Sun, Trees, Trophy, Users, Waves, X,
+  Clock, Instagram, MapPin, MessageCircle, Minus, Plus, Sparkles,
+  Sun, Trees, Users, X,
 } from 'lucide-react'
 
 const WHATSAPP = '5575991653901'
@@ -317,7 +317,7 @@ export default function App() {
           <div className="hero-media" ref={heroRef}>
             <picture>
               <source media="(max-width: 760px)" srcSet={img('hero.svg')} />
-              <img src={img('hero-wide.svg')} alt="Piscina com cascata, deck e coqueiros do Sítio João de Barro" />
+              <img src={img('hero-wide.svg')} alt="Piscina com cascata, deck e coqueiros do Sítio João de Barro em Feira de Santana" fetchpriority="high" />
             </picture>
           </div>
           <div className="hero-shade" />
@@ -573,7 +573,7 @@ export default function App() {
         <div className="footer-grid">
           <div className="footer-brand">
             <img src={img('logo-white.svg')} alt="Sítio João de Barro" />
-            <p>Seu refúgio perfeito para relaxar ou celebrar, em Humildes, Feira de Santana – BA.</p>
+            <p>Seu refúgio perfeito para relaxar ou celebrar. Sítio para alugar em Humildes, Feira de Santana – BA, para Day Use, eventos e hospedagem exclusiva.</p>
           </div>
           <nav>
             <h4>Navegue</h4>
@@ -590,7 +590,7 @@ export default function App() {
             <h4>Contato</h4>
             <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer"><MessageCircle size={16} /> {WHATSAPP_DISPLAY}</a>
             <a href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={16} /> @sitiojoaodebarrofsa</a>
-            <span className="footer-loc"><MapPin size={16} /> Humildes, Feira de Santana – BA</span>
+            <address className="footer-loc"><MapPin size={16} /> Humildes, Feira de Santana – Bahia</address>
             <span className="footer-loc"><Trees size={16} /> Day Use · Eventos · Hospedagem</span>
           </div>
         </div>

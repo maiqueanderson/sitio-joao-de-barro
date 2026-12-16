@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sitio-joao-de-barro.vercel.app/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sitio-joao-de-barro.vercel.app/images/hero-wide.svg</image:loc>
+      <image:title>Sítio João de Barro — piscina com cascata em Humildes, Feira de Santana</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sitio-joao-de-barro.vercel.app/images/casa-amarela-varanda.svg</image:loc>
+      <image:title>Hospedagem no Sítio João de Barro, Feira de Santana – BA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sitio-joao-de-barro.vercel.app/images/evento-salao.svg</image:loc>
+      <image:title>Espaço para eventos no Sítio João de Barro</image:title>
+    </image:image>
+  </url>
+</urlset>

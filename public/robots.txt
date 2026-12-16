@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sitio-joao-de-barro.vercel.app/sitemap.xml

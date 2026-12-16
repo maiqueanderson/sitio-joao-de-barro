@@ -187,6 +187,7 @@ export default function App() {
   const [faq, setFaq] = useState(0)
   const [error, setError] = useState('')
   const [sent, setSent] = useState(false)
+  const [hideFloat, setHideFloat] = useState(false)
   const [booking, setBooking] = useState({ name: '', type: 'Day Use', start: '', end: '', people: 10, notes: '' })
   const heroRef = useRef(null)
   const trackRef = useRef(null)
@@ -198,6 +199,11 @@ export default function App() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 60)
+      const reserveEl = document.getElementById('reservar')
+      if (reserveEl) {
+        const r = reserveEl.getBoundingClientRect()
+        setHideFloat(r.top < window.innerHeight * 0.75 && r.bottom > 120)
+      }
       if (heroRef.current) {
         const y = Math.min(window.scrollY, window.innerHeight)
         heroRef.current.style.transform = `translateY(${y * 0.28}px)`
@@ -594,7 +600,7 @@ export default function App() {
         </div>
       </footer>
 
-      <a className="whats-float" href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá, Sítio João de Barro! Quero informações sobre uma reserva.')}`} target="_blank" rel="noreferrer" aria-label="Falar com o sítio no WhatsApp">
+      <a className={`whats-float ${hideFloat ? 'hidden' : ''}`} href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá, Sítio João de Barro! Quero informações sobre uma reserva.')}`} target="_blank" rel="noreferrer" aria-label="Falar com o sítio no WhatsApp">
         <MessageCircle size={26} />
       </a>
 

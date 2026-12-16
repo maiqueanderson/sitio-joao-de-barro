@@ -319,3 +319,21 @@ h2 em, h1 em { font-family: 'Fraunces', serif; font-style: italic; font-weight: 
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .reveal, .hero-in { opacity: 1; transform: none; }
 }
+
+/* Correção: grade nunca estoura a largura no mobile (min-content dos campos) */
+.reserve { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); }
+.reserve > *, .detail > *, .field, .field-row > *, .booking-bar label, .steps-grid article, .footer-grid > * { min-width: 0; }
+.field input, .booking-bar input, .booking-bar select { min-width: 0; max-width: 100%; }
+.field-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.type-picker { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.type-picker button { min-width: 0; overflow: hidden; }
+.field input[type="date"] { height: 57px; -webkit-appearance: none; appearance: none; }
+.booking-bar input[type="date"] { -webkit-appearance: none; appearance: none; }
+.whats-float { transition: transform .35s var(--ease), opacity .35s; }
+.whats-float.hidden { opacity: 0; pointer-events: none; transform: translateY(16px) scale(.85); }
+@media (max-width: 1080px) { .reserve { grid-template-columns: minmax(0, 1fr); } .detail { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 680px) {
+  .field-row { grid-template-columns: minmax(0, 1fr); }
+  .type-picker button { letter-spacing: .02em; padding: 15px 2px; }
+  .reserve-form { padding: 28px 20px; }
+}

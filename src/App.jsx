@@ -47,7 +47,7 @@ const MODALITIES = [
 ]
 
 const EXPERIENCES = [
-  { image: 'piscina-cascata.svg', title: 'Piscinas com cascata', text: 'Adulto e infantil, para refrescar o dia inteiro.' },
+  { image: 'hero.svg', title: 'Piscinas com cascata', text: 'Adulto e infantil, para refrescar o dia inteiro.' },
   { image: 'quadra-areia.svg', title: 'Quadra de areia', text: 'Futevôlei, beach tênis e aquela resenha boa.' },
   { image: 'sinuca.svg', title: 'Salão de jogos', text: 'Sinuca, totó e jogos de tabuleiro.' },
   { image: 'convivio-mesa.svg', title: 'Área gourmet', text: 'Churrasqueira de tijolos e mesas para reunir todo mundo.' },
@@ -82,7 +82,7 @@ const DETAILS = [
     id: 'Hospedagem',
     eyebrow: 'Hospedagem',
     title: 'A casa amarela, só para vocês',
-    image: 'hospedagem-quarto-decor.svg',
+    image: 'hospedagem-cama.svg',
     alt: 'Quarto climatizado da hospedagem do sítio',
     text: 'Na hospedagem, o sítio inteiro é do seu grupo: casa com três quartos climatizados, sala de estar e jantar amplas, cozinha completa e toda a área de lazer — ideal para fins de semana, feriados, São João e Réveillon.',
     items: ['3 quartos climatizados', 'Sala de estar e jantar amplas', 'Cozinha completa e equipada', 'Toda a área de lazer incluída', 'Pacotes para feriados e datas especiais'],
@@ -342,7 +342,7 @@ export default function App() {
               <input type="date" min={booking.start || today} value={booking.end} onChange={(e) => set('end', e.target.value)} />
             </label>
             <label>Pessoas
-              <input type="number" min="1" max="200" value={booking.people} onChange={(e) => set('people', e.target.value)} />
+              <input type="text" inputMode="numeric" pattern="[0-9]*" value={booking.people} onChange={(e) => set('people', e.target.value.replace(/\D/g, '').slice(0, 3))} />
             </label>
             <button className="btn btn-dark" type="submit">Verificar <ArrowRight size={17} /></button>
           </form>
@@ -517,7 +517,7 @@ export default function App() {
               <div className="field">Número de pessoas
                 <div className="stepper">
                   <button type="button" aria-label="Diminuir pessoas" onClick={() => set('people', Math.max(1, Number(booking.people || 1) - 1))}><Minus size={16} /></button>
-                  <input type="number" min="1" max="200" value={booking.people} onChange={(e) => set('people', e.target.value)} aria-label="Número de pessoas" />
+                  <input type="text" inputMode="numeric" pattern="[0-9]*" value={booking.people} onChange={(e) => set('people', e.target.value.replace(/\D/g, '').slice(0, 3))} aria-label="Número de pessoas" />
                   <button type="button" aria-label="Aumentar pessoas" onClick={() => set('people', Math.min(200, Number(booking.people || 0) + 1))}><Plus size={16} /></button>
                 </div>
               </div>
